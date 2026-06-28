@@ -1,0 +1,20 @@
+## Register tenant + admin (public)
+POST http://localhost:3333/site/register
+Content-Type: application/json
+
+{
+    "tenant": {
+        "name": "Loja Exemplo Ltda",
+        "documentNumber": "12345678901234",
+        "email": "contato@lojaexemplo.com",
+        "phone": "11999999999",
+        "address": "Rua Exemplo, 100 - São Paulo",
+        "logo": "https://example.com/logo.png",
+        "slug": "loja-exemplo"
+    },
+    "admin": {
+        "name": "Admin Silva",
+        "email": "admin@lojaexemplo.com",
+        "password": "Senha@123"
+    }
+}

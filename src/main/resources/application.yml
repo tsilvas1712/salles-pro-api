@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: salles-pro
+  datasource:
+    url: jdbc:postgresql://localhost:5432/salles-pro
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.CamelCaseToUnderscoresNamingStrategy
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+    table: flyway_schema_history
+
+server:
+  port: 3333
+
+
+

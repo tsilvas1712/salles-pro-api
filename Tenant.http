@@ -1,0 +1,13 @@
+## Create Tenant
+POST http://localhost:3333/admin/tenants
+Content-Type: application/json
+
+{
+    "name": "Tenant 1",
+    "slug": "tenant-1",
+    "documentNumber": "1234567890",
+    "email": "tenant1@example.com",
+    "phone": "1234567890",
+    "address": "1234567890",
+    "logo": "https://example.com/logo.png"
+}
